@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IFRN Chat</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="chat-container">
+
+        <!-- TOPO -->
+        <div class="chat-header">
+            IFRN CHAT
+        </div>
+
+        <!-- LOGIN -->
+        <div id="login-area">
+
+            <div class="chat-box">
+
+                <div class="received">
+                    Faça login para entrar
+                </div>
+
+            </div>
+
+            <div class="chat-input">
+
+                <input type="text"
+                       id="usuario"
+                       placeholder="Usuário">
+
+                <input type="password"
+                       id="senha"
+                       placeholder="Senha">
+
+                <button onclick="fazerLogin()">
+                    Entrar
+                </button>
+
+            </div>
+
+            <p id="mensagem"
+               style="text-align:center;color:red;">
+            </p>
+
+        </div>
+
+        <!-- ÁREA DO CHAT -->
+        <div id="chat-area"
+             style="display:none; flex-direction:column; height:100%;">
+
+            <!-- BOTÕES -->
+            <div style="
+                display:flex;
+                justify-content:center;
+                gap:10px;
+                padding:10px;
+                background:#f4fff8;
+            ">
+
+                <button onclick="abrirChat('turma')">
+                    Chat Turma
+                </button>
+
+                <button onclick="abrirChat('jogos')">
+                    Chat Jogos
+                </button>
+
+                <button onclick="sair()">
+                    Sair
+                </button>
+
+            </div>
+
+            <!-- CHAT TURMA -->
+            <div id="turma" class="chat-box">
+
+                <div class="message received">
+                    <strong>Rayllao Pervesinha:</strong>
+                    O professor passou atividade nova.
+                </div>
+
+                <div class="message received">
+                    <strong>Nina dusitio:</strong>
+                    Já subi o projeto no GitHub.
+                </div>
+
+            </div>
+
+            <!-- CHAT JOGOS -->
+            <div id="jogos"
+                 class="chat-box"
+                 style="display:none;">
+
+                <div class="message received">
+                    <strong>paulinho244:</strong>
+                    Bora jogar hoje?
+                </div>
+
+                <div class="message received">
+                    <strong>manu du frifrai:</strong>
+                    Vou entrar às 20h.
+                </div>
+
+            </div>
+
+            <!-- INPUT -->
+            <div class="chat-input">
+
+                <input type="text"
+                       id="mensagemInput"
+                       placeholder="Digite sua mensagem">
+
+                <button onclick="enviarMensagem()">
+                    Enviar
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
